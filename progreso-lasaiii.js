@@ -41,7 +41,7 @@
       document.querySelectorAll('[data-locked-card]').forEach(function(el){el.hidden = seen.indexOf(el.dataset.lockedCard)!==-1;});
       if (!ready) document.getElementById('lasaiii-gallery').hidden = true;
     }
-    document.querySelectorAll('a[href="../inicio-b51b4de755/"]').forEach(function(a){a.textContent = ready ? '← Tu espacio Lasaiii' : '← Las puertas';});
+    document.querySelectorAll('a[href="../inicio-b51b4de755/"]').forEach(function(a){a.textContent = ready ? '← Tu espacio' : '← Las puertas';});
   }
   document.querySelectorAll('[data-external-door]').forEach(function(a){a.addEventListener('click',function(){mark(a.dataset.externalDoor);refresh();});});
   refresh();
