@@ -1,30 +1,53 @@
-<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="noindex,nofollow"><title>Busca a Sagitario</title>
+<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="noindex,nofollow"><title>Un cielo por descubrir</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#F8F3E9;color:#2B3A55;font-family:Georgia,'Cormorant Garamond',serif;padding:26px 16px 40px;display:flex;justify-content:center}
-.c{max-width:440px;width:100%;text-align:center}.k{font:500 12px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#2F7C86;margin-bottom:16px}
-h1{font-size:38px;line-height:1.05;margin:0 0 12px;color:#24407A}.sub{font-size:19px;font-style:italic;margin:0 0 18px}
-.sky{background:#101a33;border-radius:22px;padding:10px;margin:6px 0 10px;box-shadow:0 6px 24px rgba(16,26,51,.25)}
-svg{width:100%;height:auto;display:block}
-.row{display:flex;align-items:center;gap:14px;text-align:left;background:#fff8;border:1px solid #c9d3df;border-radius:18px;padding:12px 14px;margin:12px 0}
-.row svg{width:54px;height:54px;flex:none}.row b{display:block;font-size:19px;color:#24407A}.row span{font-size:16px;font-style:italic}
-.msg{font-size:19px;line-height:1.4;font-style:italic;margin:16px 4px}
-.ctl{font:14px system-ui,sans-serif;color:#2B3A55;margin:10px 0}.ctl input[type=range]{width:100%;accent-color:#2F7C86}
-.ctl input[type=date]{font:15px system-ui;padding:6px 10px;border-radius:10px;border:1px solid #b9c5d3;background:#fff;color:#2B3A55}
-.hora{font:600 17px system-ui,sans-serif;color:#24407A;margin:4px 0}
-button{border:0;border-radius:30px;background:#2F7C86;color:#fff;font:500 14px system-ui;padding:9px 18px;cursor:pointer}
-small{display:block;margin-top:22px;font:13px system-ui,sans-serif;opacity:.6}
+:root{color-scheme:light;--ink:#2b3a55;--navy:#24407a;--teal:#2f7c86;--gold:#e5c779;--cream:#f8f3e9;--line:#d5d9db}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Cormorant Garamond',serif;padding:30px 16px 76px;display:flex;justify-content:center}.c{max-width:520px;width:100%;text-align:center}.k,.mini{font:600 10px/1.5 system-ui,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}.intro{padding:10px 0 6px}h1{font-size:clamp(35px,8vw,46px);line-height:1.04;margin:0 0 10px;color:var(--navy);font-weight:500;letter-spacing:-.035em}.sub{font-size:18px;font-style:italic;line-height:1.45;margin:0 10px 18px}.obs-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0 20px}.nav-btn{min-height:44px;background:transparent;color:var(--navy);border:1px solid #c9d3df;font:600 13px system-ui;border-radius:12px;padding:8px 7px}.nav-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}button{cursor:pointer;border:0;border-radius:12px;background:var(--teal);color:white;font:600 14px system-ui;padding:11px 16px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #b68b38;outline-offset:3px}.pane[hidden],[hidden]{display:none!important}.sky-head{display:flex;justify-content:space-between;align-items:center;gap:7px;margin-bottom:8px}.sky-label{font:600 10px/1.3 system-ui;letter-spacing:.13em;color:var(--teal);text-align:left}.subtle{padding:8px 11px;background:#fff9;border:1px solid #c9d3df;color:var(--teal);font-size:12px;white-space:nowrap}.sky{background:#101a33;border-radius:24px;padding:8px;margin:0 0 9px;box-shadow:0 9px 28px rgba(16,26,51,.18)}svg{width:100%;height:auto;display:block}.sky-key{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;font:11px system-ui;color:#57677b;margin:10px 0}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px;vertical-align:1px}.gold{background:#c59a40}.blue{background:#7d91b5}.hora{font:600 14px/1.5 system-ui;color:var(--navy);margin:13px 0 5px;text-transform:capitalize}.ctl{font:13px system-ui;margin:10px 0 16px;color:var(--ink)}.ctl label{display:block;margin:4px 0}.ctl input[type=range]{width:100%;accent-color:var(--teal);height:30px;touch-action:pan-y}.time-ends{display:flex;justify-content:space-between;font-size:12px;color:#687789}.tile,.row{background:#fffaf2;border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0;text-align:left}.row{display:flex;align-items:center;gap:14px}.row svg{width:54px;height:54px;flex:none}.row b{display:block;font-size:18px;line-height:1.25;color:var(--navy);margin-bottom:5px}.row span{font-size:14px;line-height:1.4;display:block}.tile h2,.section-head h2{font-weight:500;font-size:25px;line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:0 0 9px}.tile p,.section-head p{font-size:16px;line-height:1.5;margin:6px 0 0}.tile .quiet,.quiet,.footnote{font:12px/1.5 system-ui;color:#637085;margin:12px 0 0}.footnote a{color:var(--teal);text-decoration:underline}.date-tile{display:flex;gap:10px;justify-content:space-between;align-items:center}.date-tile label,.memory-form label{font:600 13px system-ui;color:var(--navy)}input[type=date],input[type=number],select{font:15px system-ui;min-width:0;max-width:100%;padding:10px;border-radius:10px;border:1px solid #b9c5d3;background:#fff;color:var(--ink);min-height:44px;box-sizing:border-box}.target-tile select,.memory-form input,.memory-form select{width:100%}.target-tile .msg{font:17px/1.45 Georgia,serif;margin:13px 0}.section-head{padding:3px 4px 13px}.event{display:grid;grid-template-columns:65px 1fr;gap:12px;align-items:start}.event-day{padding:9px 4px;border-radius:12px;text-align:center;background:#edf0f4;color:var(--navy);font:500 11px system-ui;text-transform:uppercase}.event-day strong{font:500 27px Georgia;display:block}.event h3,.guide-card h3{margin:0 0 5px;font:500 20px Georgia;color:var(--navy)}.event p,.guide-card p{font-size:14px;line-height:1.45;margin:4px 0 10px}.event button,.guide-card button{background:#e8f0ed;color:#24646d;padding:8px 11px;font-size:12px;min-height:36px}.event .event-tag{display:block;font:10px/1.5 system-ui;letter-spacing:.05em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}.guide-card{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start}.guide-art{border-radius:12px;background:#15213c;color:var(--gold);padding:4px;aspect-ratio:1}.guide-card .mini{font-size:9px;letter-spacing:.05em;margin-bottom:5px}.memory-form label{display:block;margin:12px 0 7px}.memory-form label:first-child{margin-top:0}.memory-form .primary{width:100%;margin-top:17px}.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.chip{padding:6px 9px;border-radius:12px;background:#e8eeed;color:#32626a;font:600 12px system-ui}.section-head h2{font-size:30px}.back-link{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.96);border:1px solid var(--teal);border-radius:30px;padding:9px 16px;font:500 13px system-ui;color:var(--teal);text-decoration:none;white-space:nowrap;box-shadow:0 3px 12px #20304013;z-index:5}
+@media(min-width:480px){.obs-nav{grid-template-columns:repeat(4,1fr)}.nav-btn{font-size:12px}.c{max-width:520px}}@media(max-width:350px){body{padding-left:11px;padding-right:11px}.date-tile{flex-direction:column;align-items:stretch}.guide-card{grid-template-columns:72px 1fr;gap:10px}.event{grid-template-columns:54px 1fr;gap:9px}.tile{padding:13px}}
 </style>
-<div class=c>
-<div class=k>Abre una puerta</div><h1>Busca a Sagitario</h1>
-<p class=sub>Fuerteventura tiene de los mejores cielos de España.</p>
-<div class=sky><svg id=map viewBox="0 0 400 400"></svg></div>
-<div class=hora id=hora></div>
-<div class=ctl><input type=range id=sl min=0 max=100 value=0></div>
-<div class=row><svg id=moon viewBox="0 0 60 60"></svg><div><b id=mn></b><span id=mt></span></div></div>
-<div class=msg id=sg></div>
-<div class=ctl>Probar otro día: <input type=date id=dt> <button id=hoy>Hoy</button></div>
-<small>Cielo calculado para Corralejo. Mira al sur y gira el móvil como quieras: el mapa muestra todo el cielo, con el norte arriba.</small>
-</div>
+<main class="c">
+<header class="intro">
+  <div class="k">Carta 20 · Tu pequeño observatorio</div>
+  <h1>Un cielo por descubrir</h1>
+  <p class="sub">En Fuerteventura, mirar arriba siempre es un buen plan.</p>
+</header>
+<nav class="obs-nav" aria-label="Explorar el observatorio">
+  <button type="button" class="nav-btn active" data-tab="sky" aria-pressed="true">Esta noche</button>
+  <button type="button" class="nav-btn" data-tab="calendar" aria-pressed="false">Calendario</button>
+  <button type="button" class="nav-btn" data-tab="guide" aria-pressed="false">Constelaciones</button>
+  <button type="button" class="nav-btn" data-tab="memory" aria-pressed="false">Otra fecha</button>
+</nav>
+<section id="sky-pane" class="pane">
+  <div class="sky-head"><span class="sky-label" id="place-label">CORRALEJO · FUERTEVENTURA</span><button type="button" class="subtle" id="hoy">Volver a hoy</button></div>
+  <div class="sky"><svg id="map" viewBox="0 0 400 400" role="img" aria-label="Mapa del cielo con constelaciones, planetas y Luna"></svg></div>
+  <div class="sky-key"><span><i class="dot gold"></i> Constelación elegida</span><span><i class="dot blue"></i> Estrellas</span></div>
+  <div class="hora" id="hora" aria-live="polite"></div>
+  <div class="ctl"><label for="sl">Explora las horas de la noche</label><input type="range" id="sl" min="0" max="100" value="0"><div class="time-ends"><span id="night-start"></span><span id="night-end"></span></div></div>
+  <div class="tile date-tile"><label for="dt">Elige otra noche</label><input type="date" id="dt" min="1900-01-01" max="2100-12-31"></div>
+  <div class="row"><svg id="moon" viewBox="0 0 60 60" aria-hidden="true"></svg><div><b id="mn"></b><span id="mt"></span></div></div>
+  <div class="tile" id="summary-tile"><div class="mini">UN PLAN PARA HOY</div><h2 id="night-title"></h2><p id="night-text"></p><div id="visible-planets" class="chips"></div></div>
+  <div class="tile target-tile"><div class="mini">ENCUENTRA UNA CONSTELACIÓN</div><h2><label for="target-select">Busca en el cielo</label></h2><select id="target-select"></select><p class="msg" id="sg"></p><p id="target-tip" class="quiet"></p></div>
+  <p class="footnote">Mapa de todo el cielo: norte arriba, este a la izquierda, sur abajo. Es una simulación astronómica; las nubes y la contaminación lumínica pueden cambiar lo que realmente ves.</p>
+</section>
+<section id="calendar-pane" class="pane" hidden>
+  <div class="section-head"><div class="mini">GUARDA UNA NOCHE PARA TI</div><h2>Próximas citas con el cielo</h2><p>Fechas para mirar arriba, incluso si no tienes nada planeado.</p></div>
+  <div id="calendar-list"></div>
+  <p class="footnote">Fases de la Luna calculadas para la hora de Canarias. Las lluvias de meteoros son fechas orientativas de máxima actividad anual; pueden variar. <a href="https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/" target="_blank" rel="noopener noreferrer">Más sobre meteoros · NASA</a></p>
+  <div class="tile"><div class="mini">PARA UNA NOCHE DE ESTRELLAS</div><h2>Sin telescopio, sin prisas</h2><p>Elige un lugar oscuro, con horizonte despejado y acceso permitido. Lleva algo de abrigo, aparta el móvil y deja que tus ojos se acostumbren unos 20–30 minutos a la oscuridad. Para los meteoros, mira una zona amplia del cielo.</p></div>
+</section>
+<section id="guide-pane" class="pane" hidden>
+  <div class="section-head"><div class="mini">APRENDE A RECONOCER EL CIELO</div><h2>Pequeños dibujos del universo</h2><p>Elige uno para destacarlo en el mapa y saber dónde buscarlo esta noche.</p></div><div id="guide-list"></div>
+</section>
+<section id="memory-pane" class="pane" hidden>
+  <div class="section-head"><div class="mini">VIAJA EN EL TIEMPO</div><h2>El cielo del día en que naciste</h2><p>O el de cualquier fecha que te haga ilusión recordar.</p></div>
+  <form id="memory-form" class="tile memory-form">
+    <label for="memory-date">Fecha</label><input type="date" id="memory-date" min="1900-01-01" max="2100-12-31" required>
+    <label for="memory-place">Desde dónde mirar</label><select id="memory-place"><option value="corralejo">Corralejo, Fuerteventura</option><option value="bilbao">Bilbao</option><option value="custom">Otro lugar (coordenadas)</option></select>
+    <div id="memory-custom" hidden><label for="memory-lat">Latitud (°)</label><input id="memory-lat" type="number" step="any" min="-66" max="66" placeholder="28.73"><label for="memory-lon">Longitud (°)</label><input id="memory-lon" type="number" step="any" min="-180" max="180" placeholder="-13.87"><p class="quiet">En otro lugar, las horas se muestran en UTC.</p></div>
+    <button class="primary" type="submit">Ver el cielo de aquella noche</button>
+    <p class="quiet">No hace falta saber la hora exacta de nacimiento. Podrás recorrer la noche con el deslizador. La fecha y el lugar no se guardan ni se envían a ningún servidor.</p>
+  </form>
+</section>
+</main>
 <script>/*
  MIT
 
@@ -291,22 +314,10 @@ var TZ='Atlantic/Canary';
 function fmtT(d){return d.toLocaleTimeString('es-ES',{timeZone:TZ,hour:'2-digit',minute:'2-digit'})}
 function fmtD(d){return d.toLocaleDateString('es-ES',{timeZone:TZ,weekday:'long',day:'numeric',month:'long'})}
 function rad(x){return x*Math.PI/180}
-function hor(ra,dec,date){var h=Astronomy.Horizon(date,OBS,ra/15,dec,'normal');return h}
+var rotationDate=null,rotation=null; function hor(ra,dec,date){if(rotationDate!==date.getTime()){rotationDate=date.getTime();rotation=Astronomy.Rotation_EQJ_EQD(date)}var v=Astronomy.VectorFromSphere(new Astronomy.Spherical(dec,ra,1),date);var eq=Astronomy.EquatorFromVector(Astronomy.RotateVector(rotation,v));return Astronomy.Horizon(date,OBS,eq.ra,eq.dec,'normal')}
 function sunAlt(d){var e=Astronomy.Equator('Sun',d,OBS,true,true);return Astronomy.Horizon(d,OBS,e.ra,e.dec,'normal').altitude}
-function sep(ra1,d1,ra2,d2){var a=rad(d1),b=rad(d2),c=rad(ra1-ra2);return Math.acos(Math.sin(a)*Math.sin(b)+Math.cos(a)*Math.cos(b)*Math.cos(c))*180/Math.PI}
-var q=new URLSearchParams(location.search),base,t0,t1,cur;
-function setDay(d){ // d: any instant of the chosen day
-  var noon=new Date(d.getTime());
-  var s=Astronomy.SearchAltitude('Sun',OBS,-1,noon,1,-12); // evening
-  var now=d, sa=sunAlt(now);
-  if(sa<-12){ // already night: window from previous dusk-ish to next dawn
-    t0=now; }
-  else t0=s?s.date:now;
-  var e=Astronomy.SearchAltitude('Sun',OBS,+1,t0,1,-12);
-  t1=e?e.date:new Date(t0.getTime()+10*3600e3);
-  var sl=document.getElementById('sl');sl.min=0;sl.max=Math.round((t1-t0)/60000/15);
-  var def=Math.min(sl.max,Math.round(60/15)+ (sa<-12?0:0));sl.value=def;draw()
-}
+function sep(ra1,d1,ra2,d2){var a=rad(d1),b=rad(d2),c=rad(ra1-ra2);return Math.acos(Math.max(-1,Math.min(1,Math.sin(a)*Math.sin(b)+Math.cos(a)*Math.cos(b)*Math.cos(c))))*180/Math.PI}
+var t0,t1;
 function when(){var sl=document.getElementById('sl');return new Date(t0.getTime()+sl.value*15*60000)}
 function moonIcon(frac,ph){ // ph 0..360, lit on right when waxing
   var R=26,c=30,svg='<circle cx=30 cy=30 r=26 fill="#27355a"/>';
@@ -330,7 +341,7 @@ var DIRS=['norte','nornoreste','noreste','estenoreste','este','estesureste','sur
 function dir(az){return DIRS[Math.round(az/22.5)%16]}
 function draw(){
   var d=when(),cx=200,cy=200,R=184;
-  document.getElementById('hora').textContent=fmtD(d)+' · '+fmtT(d)+' (hora de Canarias)';
+  document.getElementById('hora').textContent=d.toLocaleDateString('es-ES',{timeZone:TZ,weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+fmtT(d)+' ('+(TZ==='Atlantic/Canary'?'hora de Canarias':TZ==='Europe/Madrid'?'hora peninsular':'UTC')+')';
   function P(az,alt){var r=(90-alt)/90*R,a=rad(az);return [cx-r*Math.sin(a),cy-r*Math.cos(a)]}
   var s='<defs><radialGradient id=g cx=50% cy=50% r=50%><stop offset=0 stop-color="#1b2b55"/><stop offset=1 stop-color="#0b1330"/></radialGradient></defs>';
   s+='<circle cx=200 cy=200 r=190 fill="url(#g)" stroke="#7d8fb8" stroke-width=1.2 />';
@@ -341,7 +352,7 @@ function draw(){
     segs.forEach(function(sg){var prev=null;sg.forEach(function(pt){var h=hor(pt[0],pt[1],d);var ok=h.altitude>-2;
       if(id=='Sgr'&&h.altitude>0)sgrUp=true;
       if(ok){var xy=P(h.azimuth,Math.max(h.altitude,0));p+=(prev?'L':'M')+xy[0].toFixed(1)+' '+xy[1].toFixed(1);prev=1}else prev=null})});
-    var isS=id=='Sgr';
+    var isS=id===target;
     s+='<path d="'+p+'" fill=none stroke="'+(isS?'#f2c86b':'#8fa5d6')+'" stroke-opacity="'+(isS?0.95:0.38)+'" stroke-width="'+(isS?2:0.8)+'"/>';
   }
   // stars
@@ -351,8 +362,8 @@ function draw(){
   DATA.l.forEach(function(t){var h=hor(t[0],t[1],d);if(h.altitude<8)return;var xy=P(h.azimuth,h.altitude);
     s+='<text x='+(xy[0]+5).toFixed(1)+' y='+(xy[1]-4).toFixed(1)+' font-size=9.5 fill="#cfd9f3" font-family="system-ui,sans-serif">'+t[2]+'</text>'});
   // constellation names (a few)
-  ['Sgr','Sco','Cyg','Lyr','Aql','UMa','Cas','Ori','Tau','Leo','Gem','Cep','Cru','Peg','And','Per','CMa','Boo','Vir','Aur','Cen','Tau'].forEach(function(id){var n=DATA.n[id];if(!n)return;var h=hor(n[1],n[2],d);if(h.altitude<12)return;var xy=P(h.azimuth,h.altitude);
-    s+='<text x='+xy[0].toFixed(1)+' y='+xy[1].toFixed(1)+' font-size="'+(id=='Sgr'?13:9)+'" text-anchor=middle fill="'+(id=='Sgr'?'#f6d98d':'#8fa5d6')+'" font-style=italic font-family=Georgia,serif '+(id=='Sgr'?'font-weight=700':'')+'>'+n[0]+'</text>'});
+  [...new Set([target,'Sgr','Sco','Cyg','Lyr','Aql','UMa','Cas','Ori','Tau','Leo','Gem','Cep','Cru','Peg','And','Per','CMa','Boo','Vir','Aur','Cen','Tau'])].forEach(function(id){var n=DATA.n[id];if(!n)return;var h=hor(n[1],n[2],d);if(h.altitude<12)return;var xy=P(h.azimuth,h.altitude);
+    s+='<text x='+xy[0].toFixed(1)+' y='+xy[1].toFixed(1)+' font-size="'+(id===target?13:9)+'" text-anchor=middle fill="'+(id===target?'#f6d98d':'#8fa5d6')+'" font-style=italic font-family=Georgia,serif '+(id===target?'font-weight=700':'')+'>'+n[0]+'</text>'});
   // planets
   var PL=[['Mercury','Mercurio','#c9b29a'],['Venus','Venus','#fff2c4'],['Mars','Marte','#ff8a65'],['Jupiter','Júpiter','#ffd9a0'],['Saturn','Saturno','#e8d59a']],pl=[];
   PL.forEach(function(b){var e=Astronomy.Equator(b[0],d,OBS,true,true),h=Astronomy.Horizon(d,OBS,e.ra,e.dec,'normal');if(h.altitude>3){var xy=P(h.azimuth,h.altitude);pl.push(b[1]);
@@ -369,21 +380,72 @@ function draw(){
   document.getElementById('mn').textContent=phaseName(ph)+' · '+Math.round(fr*100)+'% iluminada';
   var mr=Astronomy.SearchRiseSet('Moon',OBS,+1,t0,1),ms=Astronomy.SearchRiseSet('Moon',OBS,-1,t0,1);
   var txt=[];if(mr)txt.push('sale a las '+fmtT(mr.date));if(ms)txt.push('se pone a las '+fmtT(ms.date));
-  document.getElementById('mt').textContent=(mh.altitude>0?'Ahora está en el cielo (hacia el '+dir(mh.azimuth)+'). ':'Ahora está bajo el horizonte. ')+(txt.length?'Hoy '+txt.join(' y ')+'.':'')+(pl.length?' Planetas visibles: '+pl.join(', ')+'.':'');
-  // Sagitario
-  var SG={ra:285,dec:-26},se=Astronomy.Equator('Sun',d,OBS,true,true),sepSun=sep(SG.ra,SG.dec,se.ra*15,se.dec);
-  var best=-90,bestT=null,rise=null;for(var tt=t0.getTime();tt<=t1.getTime();tt+=15*60000){var hh=hor(SG.ra,SG.dec,new Date(tt));if(hh.altitude>best){best=hh.altitude;bestT=new Date(tt)}}
-  var hs=hor(SG.ra,SG.dec,d),msg;
-  if(sepSun<45)msg='Hoy no la verás: Sagitario está en el mismo lado del cielo que el Sol y se pierde en su luz. Por eso no sale en el mapa.<br><br>Su cita es en verano: de noche, mirando al sur, hacia el centro de la Vía Láctea. Busca una tetera de estrellas y deja que te encuentre.';
-  else if(best<8)msg='Esta noche Sagitario se queda casi pegada al horizonte y no llega a verse bien. Su mejor época es el verano.';
-  else if(hs.altitude>5)msg='Ahí está. A esta hora Sagitario está '+Math.round(hs.altitude)+'º sobre el horizonte, hacia el '+dir(hs.azimuth)+': busca la zona dorada del mapa. Con la luz de la luna se ve peor; mejor lejos de las farolas.';
-  else msg='Esta noche Sagitario aparece más tarde o más temprano: la mejor hora para verla es hacia las '+fmtT(bestT)+' (mueve la barra de arriba para ver cómo sube).';
-  document.getElementById('sg').innerHTML=msg;
+  document.getElementById('mt').textContent=(mh.altitude>0?'A esta hora está en el cielo (hacia el '+dir(mh.azimuth)+'). ':'A esta hora está bajo el horizonte. ')+(txt.length?'Durante esta noche y el día siguiente: '+txt.join(' y ')+'.':'');
+  skySummary(d,pl,fr,mh); targetSummary(d);
 }
 var sl=document.getElementById('sl'),dt=document.getElementById('dt');
-sl.addEventListener('input',draw);
-function pick(v){setDay(v?new Date(v+'T12:00:00Z'):new Date())}
-dt.addEventListener('change',function(){pick(dt.value)});
-document.getElementById('hoy').addEventListener('click',function(){dt.value='';setDay(new Date())});
-if(q.get('d')){var x=new Date(q.get('d'));setDay(x);if(q.get('h')){sl.value=+q.get('h');draw()}}else setDay(new Date());
-</script><a href="../inicio-b51b4de755/" style="position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.9);border:1px solid #2F7C86;border-radius:30px;padding:8px 16px;font:500 13px system-ui,sans-serif;color:#2F7C86;text-decoration:none;white-space:nowrap">← Todas las puertas</a><script src="../progreso-lasaiii.js" data-puerta="20" defer></script></html>
+const $=id=>document.getElementById(id);
+const GUIDES={
+ Sgr:{name:'Sagitario',coord:[285,-26],season:'Verano',tip:'Busca el dibujo de una tetera. Su pico apunta hacia la región central de la Vía Láctea.'},
+ Ori:{name:'Orión',coord:[83,6],season:'Invierno',tip:'Sus tres estrellas alineadas forman el cinturón. Betelgeuse, rojiza, y Rigel, azulada, ayudan a reconocerlo.'},
+ UMa:{name:'Osa Mayor',coord:[169.69,50.72],season:'Todo el año · mejor en primavera',tip:'Localiza el Gran Carro. Al prolongar la línea que une las dos estrellas del extremo del cazo, llegarás aproximadamente a la Polar.'},
+ Cas:{name:'Casiopea',coord:[19.79,62.18],season:'Otoño e invierno',tip:'Cinco estrellas brillantes dibujan una W (o una M, según la hora), cerca del norte.'},
+ Sco:{name:'Escorpio',coord:[254,-32],season:'Verano',tip:'Busca Antares, una estrella de color rojizo. Desde allí, la cadena de estrellas curva recuerda la cola de un escorpión.'},
+ Cyg:{name:'Cisne',coord:[308.82,44.55],season:'Verano y otoño',tip:'Deneb corona una cruz de estrellas. Forma el Triángulo de Verano con Vega y Altair.'},
+ Lyr:{name:'Lira',coord:[282.79,36.69],season:'Verano',tip:'Vega destaca entre las estrellas brillantes. Cerca se encuentra el pequeño paralelogramo que forma la Lira.'},
+ Tau:{name:'Tauro',coord:[70,15],season:'Otoño e invierno',tip:'Busca la V de las Híades y la estrella anaranjada Aldebarán. Las Pléyades están cerca, como un pequeño racimo.'},
+ Leo:{name:'Leo',coord:[160,13],season:'Primavera',tip:'Busca Régulo y las estrellas con forma de hoz, como un signo de interrogación invertido.'},
+ Gem:{name:'Géminis',coord:[106.06,22.6],season:'Invierno',tip:'Cástor y Pólux son las dos estrellas brillantes que coronan las figuras de los gemelos.'}
+};
+let target='Sgr',place='Corralejo · Fuerteventura',selectedNight='',nightFallback=false;
+const fmtLocalDate=d=>new Intl.DateTimeFormat('sv-SE',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
+function localNoon(v){const [y,m,day]=v.split('-').map(Number);let guessed=new Date(Date.UTC(y,m-1,day,12));const parts=new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(guessed);const hour=Number(parts.find(p=>p.type==='hour').value),minute=Number(parts.find(p=>p.type==='minute').value);return new Date(guessed.getTime()+(12-hour)*3600000-minute*60000)}
+function priorDay(v){const d=new Date(v+'T12:00:00Z');d.setUTCDate(d.getUTCDate()-1);return d.toISOString().slice(0,10)}
+function selectNight(v,preferNow=false){selectedNight=v;const noon=localNoon(v);const dusk=Astronomy.SearchAltitude('Sun',OBS,-1,noon,1,-12);nightFallback=!dusk || dusk.date.getTime()-noon.getTime()>15*3600000;t0=nightFallback?new Date(noon.getTime()+6*3600000):dusk.date;const dawn=Astronomy.SearchAltitude('Sun',OBS,1,t0,1,-12);if(!dawn||dawn.date-t0>20*3600000){nightFallback=true;t1=new Date(t0.getTime()+12*3600000)}else t1=dawn.date;sl.min=0;sl.max=Math.max(1,Math.floor((t1-t0)/900000));sl.value=preferNow?Math.max(0,Math.min(+sl.max,Math.round((Date.now()-t0.getTime())/900000))):Math.min(4,+sl.max);dt.value=v;$('night-start').textContent=fmtT(t0);$('night-end').textContent=fmtT(t1);$('place-label').textContent=place.toUpperCase();draw()}
+function today(){OBS=new Astronomy.Observer(28.7306,-13.8663,12);TZ='Atlantic/Canary';place='Corralejo · Fuerteventura';const now=new Date();let v=fmtLocalDate(now);const hour=Number(new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',hourCycle:'h23'}).format(now));if(hour<12 && sunAlt(now)<-12)v=priorDay(v);selectNight(v,true)}
+function changeDate(v){if(v && v>='1900-01-01' && v<='2100-12-31')selectNight(v);}
+function tab(name,scroll=false){document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!==name+'-pane');document.querySelectorAll('.nav-btn').forEach(b=>{const active=b.dataset.tab===name;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});if(scroll)document.querySelector('.obs-nav').scrollIntoView({block:'start',behavior:'smooth'})}
+function setTarget(id,open){if(!GUIDES[id])return;target=id;$('target-select').value=id;draw();if(open)tab('sky',true)}
+function skySummary(d,pl,fr,mh){
+  const dark=sunAlt(d)<-12;
+  $('night-title').textContent=!dark?'El cielo todavía tiene luz':fr<.25||mh.altitude<0?'Una buena ocasión para mirar arriba':'La Luna también será protagonista';
+  $('night-text').textContent=!dark?'La posición de los astros es calculada, pero con la luz del Sol no podrás ver la mayoría de las estrellas.':fr<.25||mh.altitude<0?'Si el cielo está despejado y encuentras un sitio oscuro, las estrellas más débiles tendrán más posibilidades de verse.':'La luz lunar ilumina la noche y puede ocultar los objetos más tenues. Aun así, es una oportunidad estupenda para buscar las estrellas brillantes y observar la Luna.';
+  if(nightFallback)$('night-text').textContent+=' En esta ubicación no hay un intervalo normal de crepúsculo náutico para esta fecha: mostramos una franja aproximada.';
+  $('visible-planets').replaceChildren();pl.forEach(name=>{const e=document.createElement('span');e.className='chip';e.textContent=name;$('visible-planets').append(e)});
+}
+function targetSummary(d){
+  const g=GUIDES[target],hs=hor(g.coord[0],g.coord[1],d);
+  let best=-90,bestT=null; for(let tt=t0.getTime();tt<=t1.getTime();tt+=900000){const h=hor(g.coord[0],g.coord[1],new Date(tt));if(h.altitude>best){best=h.altitude;bestT=new Date(tt)}}
+  const se=Astronomy.Equator('Sun',d,OBS,true,true);const near=sep(g.coord[0],g.coord[1],se.ra*15,se.dec);
+  let msg;
+  if(sunAlt(d)>-12)msg='Todavía hay claridad. Mueve la hora para explorar un momento más oscuro.';
+  else if(near<35)msg=g.name+' está demasiado cerca de la dirección del Sol en estas fechas. Prueba otra temporada.';
+  else if(hs.altitude>10)msg=g.name+' está aproximadamente a '+Math.round(hs.altitude)+'° sobre el horizonte, hacia el '+dir(hs.azimuth)+'. Sigue las líneas doradas del mapa.';
+  else if(best>10)msg='En la noche elegida, '+g.name+' alcanza su punto más alto hacia las '+fmtT(bestT)+'. Mueve la barra hasta esa hora.';
+  else msg=g.name+' apenas se eleva sobre el horizonte esta noche. Prueba otra época del año.';
+  $('sg').textContent=msg;$('target-tip').textContent=g.tip;
+}
+const METEORS=[
+ [1,3,'Cuadrántidas','Primeros días de enero · mejor antes del amanecer.'],
+ [4,22,'Líridas','Alrededor del 22 de abril · mira después de medianoche.'],
+ [5,5,'Eta acuáridas','Principios de mayo · antes del amanecer.'],
+ [8,12,'Perseidas','Mediados de agosto · lleva una manta y busca un cielo oscuro.'],
+ [10,21,'Oriónidas','Finales de octubre · mejor de madrugada.'],
+ [11,17,'Leónidas','Mediados de noviembre · prueba antes del amanecer.'],
+ [12,13,'Gemínidas','Mediados de diciembre · suelen ser una de las lluvias más destacadas.']
+];
+function renderCalendar(){
+  const events=[],now=new Date(),year=Number(new Intl.DateTimeFormat('en',{timeZone:'Atlantic/Canary',year:'numeric'}).format(now));
+  const labels=['Luna nueva','Cuarto creciente','Luna llena','Cuarto menguante'];
+  const desc=['Una de las mejores ocasiones del mes para buscar objetos débiles, con poca luz lunar.','Una oportunidad para distinguir detalles de la superficie lunar.','Ideal para observar la Luna brillante. Su luz dificulta ver estrellas tenues.','La Luna suele verse en la segunda mitad de la noche.'];
+  let m=Astronomy.SearchMoonQuarter(now);for(let i=0;i<8;i++){const d=m.time.date;events.push({d,title:labels[m.quarter],desc:desc[m.quarter],tag:'Fase lunar · '+d.toLocaleTimeString('es-ES',{timeZone:'Atlantic/Canary',hour:'2-digit',minute:'2-digit'})+' h'});m=Astronomy.NextMoonQuarter(m)}
+  for(let y=year;y<=year+1;y++)for(const [month,day,title,description] of METEORS){const d=new Date(Date.UTC(y,month-1,day,12));if(d>=new Date(now.getTime()-86400000))events.push({d,title,desc:description,tag:'Lluvia de estrellas · fecha orientativa'});}
+  events.sort((a,b)=>a.d-b.d);const upcoming=events.slice(0,11);const root=$('calendar-list');root.replaceChildren();let featured=events.find(e=>e.title==='Perseidas');if(featured&&!upcoming.includes(featured))upcoming.push(featured);
+  for(const e of upcoming){const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Atlantic/Canary',year:'numeric',month:'2-digit',day:'2-digit'}).format(e.d);const item=document.createElement('article');item.className='tile event';item.innerHTML='<div class="event-day"><strong></strong><span></span></div><div><span class="event-tag"></span><h3></h3><p></p><button type="button">Explorar esa noche →</button></div>';item.querySelector('strong').textContent=date.slice(-2);item.querySelector('.event-day span').textContent=e.d.toLocaleDateString('es-ES',{timeZone:'Atlantic/Canary',month:'short',year:'numeric'});item.querySelector('.event-tag').textContent=e.tag;item.querySelector('h3').textContent=e.title;item.querySelector('p').textContent=e.desc;item.querySelector('button').addEventListener('click',()=>{OBS=new Astronomy.Observer(28.7306,-13.8663,12);TZ='Atlantic/Canary';place='Corralejo · Fuerteventura';selectNight(date);tab('sky',true)});root.append(item)}
+}
+function diagram(id){const g=GUIDES[id],segments=DATA.c[id],pts=segments.flat(),xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);const scale=Math.min(77/Math.max(1,(maxX-minX)*Math.cos(rad(g.coord[1]))),77/Math.max(1,maxY-minY)),x=p=>50-(p[0]-(minX+maxX)/2)*Math.cos(rad(g.coord[1]))*scale,y=p=>50-(p[1]-(minY+maxY)/2)*scale;return '<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#e5c779" stroke-width="1.2">'+segments.map(seg=>'<polyline points="'+seg.map(p=>x(p).toFixed(1)+','+y(p).toFixed(1)).join(' ')+'"/>').join('')+'</g>'+pts.map(p=>'<circle cx="'+x(p).toFixed(1)+'" cy="'+y(p).toFixed(1)+'" r="1.8" fill="#fff3cd"/>').join('')+'</svg>'}
+function renderGuide(){const root=$('guide-list');for(const [id,g] of Object.entries(GUIDES)){const opt=document.createElement('option');opt.value=id;opt.textContent=g.name;$('target-select').append(opt);const card=document.createElement('article');card.className='tile guide-card';card.innerHTML='<div class="guide-art">'+diagram(id)+'</div><div><div class="mini"></div><h3></h3><p></p><button type="button">Buscar en el mapa →</button></div>';card.querySelector('.mini').textContent=g.season;card.querySelector('h3').textContent=g.name;card.querySelector('p').textContent=g.tip;card.querySelector('button').addEventListener('click',()=>setTarget(id,true));root.append(card)}}
+function initObservatory(){document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>tab(b.dataset.tab)));renderGuide();renderCalendar();$('target-select').addEventListener('change',e=>setTarget(e.target.value,false));sl.addEventListener('input',draw);dt.addEventListener('change',()=>changeDate(dt.value));$('hoy').addEventListener('click',today);$('memory-place').addEventListener('change',()=>{const show=$('memory-place').value==='custom';$('memory-custom').hidden=!show;$('memory-lat').required=show;$('memory-lon').required=show});$('memory-form').addEventListener('submit',e=>{e.preventDefault();const p=$('memory-place').value;if(p==='bilbao'){OBS=new Astronomy.Observer(43.263,-2.935,19);TZ='Europe/Madrid';place='Bilbao'}else if(p==='custom'){OBS=new Astronomy.Observer(+$('memory-lat').value,+$('memory-lon').value,0);TZ='UTC';place='Ubicación elegida · UTC'}else{OBS=new Astronomy.Observer(28.7306,-13.8663,12);TZ='Atlantic/Canary';place='Corralejo · Fuerteventura'}selectNight($('memory-date').value);tab('sky',true)});today();const q=new URLSearchParams(location.search);const d=q.get('d');if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)){changeDate(d);if(q.has('h')){sl.value=+q.get('h');draw()}}}
+
+initObservatory();
+</script><a class="back-link" href="../inicio-b51b4de755/">← Todas las puertas</a><script src="../progreso-lasaiii.js" data-puerta="20" defer></script></html>
