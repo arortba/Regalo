@@ -1,7 +1,449 @@
-<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="noindex,nofollow"><title>¿Quién de los dos…?</title><link rel="stylesheet" href="../assets/tipografia.css"><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#F8F3E9;color:#2B3A55;font-family:var(--gift-font);display:flex;align-items:center;justify-content:center;padding:28px}
-.c{max-width:420px;width:100%;text-align:center}.k{font:500 12px/1 var(--gift-font);letter-spacing:.2em;text-transform:uppercase;color:#B27B34;margin-bottom:18px}
-h1{font-size:40px;line-height:1.05;margin:0 0 18px;color:#24407A}p{font-size:21px;line-height:1.4;font-style:italic;margin:0 0 22px}
-button,a.b{display:inline-block;border:0;border-radius:40px;background:#B27B34;color:#fff;font:500 16px var(--gift-font);padding:14px 28px;text-decoration:none;cursor:pointer}
-#r{min-height:90px;font-size:26px;line-height:1.3;margin:26px 0;font-style:italic}small{display:block;margin-top:26px;font:13px var(--gift-font);opacity:.6}
-/* Ajuste de tipografía */
-h1{font-weight:700;letter-spacing:-.035em}</style><div class=c><div class=k>Para compartir</div><h1>¿Quién de los dos…?</h1><p>Aunque ya no seáis niñxs: a la de tres, señalad.</p><p style="font-size:16px;opacity:.85">Hay infinidad de preguntas y no hay que acabarlas: cada uno lleva su cuenta de quién va «ganando» y cogéis las que queráis, el tiempo que os apetezca.</p><div id=r></div><button onclick="g()">Siguiente</button><script>var P=["¿Quién se levanta de mejor humor?", "¿Quién es más probable que se pierda con el mapa en la mano?", "¿Quién llora antes en una peli?", "¿Quién tiene peor orientación?", "¿Quién se queda dormido primero en el sofá?", "¿Quién ganaría una discusión sobre quién tiene razón?", "¿Quién sería la primera persona en hacer amigos en un viaje?", "¿Quién tarda más en elegir qué cenar?", "¿Quién es más cabezón?", "¿Quién se acuerda de las fechas importantes?", "¿Quién le habla más a Mika?", "¿Quién tiene más cosas sin terminar?", "¿Quién contestaría antes un mensaje?", "¿Quién se emociona más con un plan de viaje?", "¿Quién cocina mejor?", "¿Quién tiene el móvil con más fotos de Mika?", "¿Quién es más de ver la serie otra vez que una nueva?", "¿Quién es más cascarrabias?", "¿Quién llega antes a los sitios?", "¿Quién tiene más pestañas abiertas en el móvil?", "¿Quién se deja más tazas de café por ahí?", "¿Quién pone más alarmas antes de levantarse?", "¿Quién pierde más veces las llaves?", "¿Quién es más de planear y quién de improvisar?", "¿Quién se ríe más fuerte?", "¿Quién cuenta peor un chiste?", "¿Quién se enfada más rápido, pero se le pasa antes?", "¿Quién da mejores consejos?", "¿Quién se pone más nervioso antes de un viaje?", "¿Quién guarda mejor un secreto?", "¿Quién ganaría en un juego de mesa?", "¿Quién tiene mejor gusto para la música?", "¿Quién elegiría la peli y quién se arrepentiría de ella?", "¿Quién se adaptaría antes a vivir en otro país?", "¿Quién se llevaría más cosas a una isla desierta?", "¿Quién es más de playa y quién de montaña?", "¿A quién obedece más Mika?", "¿A quién le da más besos Mika?", "¿Quién le compra más juguetes a Mika?", "¿Quién se emociona más con un regalo, antes incluso de abrirlo?", "¿Quién se queda más rato en el sofá después de comer?", "¿Quién diría que sí a un plan loco a las doce de la noche?", "¿Quién se queda sin batería en el móvil más veces?", "¿Quién tiene más listas de «cosas por hacer»?", "¿Quién se marcaría un karaoke sin que se lo pidan?", "¿Quién se acuerda mejor de los cumpleaños?", "¿Quién descubriría antes un sitio bonito en un viaje?", "¿Quién tardaría más en hacer la maleta?", "¿Quién pone peor cara si se queda sin café?", "¿Quién se haría amigo antes de un desconocido?"];var Q=[];function g(){if(!Q.length){Q=P.map(function(_,i){return i}).sort(function(){return Math.random()-.5})}var r=document.getElementById("r");r.textContent=P[Q.pop()]}g()</script></div><a href="../inicio-b51b4de755/" style="position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.9);border:1px solid #2F7C86;border-radius:30px;padding:8px 16px;font:500 13px var(--gift-font);color:#2F7C86;text-decoration:none;white-space:nowrap">← Todas las puertas</a><script src="../progreso-lasaiii.js" data-puerta="33" defer></script>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#F8F3E9"><title>¿Quién de los dos…?</title><link rel="stylesheet" href="../assets/tipografia.css"><link rel="stylesheet" href="../assets/coherencia.css">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#fffdf8 0,var(--gift-paper) 65%);color:var(--gift-ink);font:16px/1.5 var(--gift-font)}.page{max-width:600px;margin:auto;padding:20px 24px calc(38px + env(safe-area-inset-bottom,0px))}.hero{margin:18px 0 25px}.hero h1{font-size:clamp(35px,8.5vw,47px);line-height:1.04;letter-spacing:-.05em;color:var(--gift-navy);margin:0 0 12px}.hero p{margin:0;max-width:440px;color:#526357}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}.chip{font:600 13px/1.25 var(--gift-font);color:#365344;border:1px solid #d5dacd;border-radius:999px;background:#fffdf8;padding:9px 13px;min-height:39px;cursor:pointer}.chip[aria-pressed=true]{background:#2F7C86;color:white;border-color:#2F7C86}.deck{position:relative;max-width:490px;margin:auto}.question-card{position:relative;isolation:isolate;overflow:hidden;min-height:252px;border:1px solid #ddd2ba;background:#fffdf8;border-radius:18px;box-shadow:0 10px 24px -16px #2b3a5550,inset 0 0 0 7px #fffdf8,inset 0 0 0 8px #d5c6a9;padding:30px 26px 26px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;gap:16px}.flowers{position:absolute;z-index:-1;pointer-events:none;width:110px;opacity:.62;right:-20px;bottom:-16px}.caption{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8a6935;margin:0}.question{font-size:clamp(24px,6.1vw,33px);font-weight:600;letter-spacing:-.025em;line-height:1.28;color:#24407A;margin:0}.mark{width:26px;height:3px;border-radius:5px;background:#b58d50;display:block;margin:auto}.draw-controls{display:flex;flex-wrap:wrap;gap:9px;margin:17px auto 0}.primary,.secondary{min-height:49px;cursor:pointer;border-radius:999px;padding:12px 18px;font:700 15px/1.2 var(--gift-font)}.primary{background:#2F7C86;color:white;border:1px solid #2F7C86;flex:1}.secondary{background:transparent;color:#2F7C86;border:1px solid #b5c8bf}.progress{font-size:13px;color:#526357;text-align:center;margin:15px 0 0}.hint{font-size:13px;line-height:1.5;text-align:center;color:#657168;margin:17px 0 0}.question-card.card-enter{animation:appear .24s ease-out}@keyframes appear{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}@media(max-width:360px){.page{padding-inline:15px}.question-card{padding:27px 19px;min-height:240px}.chip{padding-inline:11px}.hero{margin-bottom:20px}}@media(prefers-reduced-motion:reduce){.question-card.card-enter{animation:none}}
+</style></head><body><main class="page">
+<nav class="gift-top" aria-label="Volver a las puertas"><a class="gift-return" href="../inicio-b51b4de755/">← Las puertas</a><span class="gift-number">Carta 33</span></nav>
+<header class="hero"><h1>¿Quién de los dos…?</h1><p>Aunque ya no seáis niñxs: a la de tres, señalad. Elegid lo que os apetezca y, si no coincidís, ¡que cada uno defienda su respuesta!</p></header>
+<div class="chips" id="categories" role="group" aria-label="Tipo de pregunta"></div>
+<section class="deck" aria-label="Baraja de preguntas">
+<article class="question-card" id="card">
+<img class="flowers" alt="" aria-hidden="true" src="data:image/png;base64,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">
+<p class="caption" id="category">De diario</p><p class="question" id="question" aria-live="polite"></p><span class="mark" aria-hidden="true"></span>
+</article>
+<div class="draw-controls"><button class="primary" type="button" id="next">Siguiente pregunta →</button><button class="secondary" type="button" id="restart" hidden>Otra ronda</button></div>
+<p class="progress" id="progress" aria-live="polite"></p>
+<p class="hint">No hace falta acabarlas. Podéis dejarlo para otro día y seguir cuando queráis.</p>
+</section>
+</main><script>
+const questions=[
+  {
+    "id": 0,
+    "cat": "De diario",
+    "q": "¿Quién se levanta de mejor humor?"
+  },
+  {
+    "id": 4,
+    "cat": "De diario",
+    "q": "¿Quién se queda dormido primero en el sofá?"
+  },
+  {
+    "id": 7,
+    "cat": "De diario",
+    "q": "¿Quién tarda más en elegir qué cenar?"
+  },
+  {
+    "id": 9,
+    "cat": "De diario",
+    "q": "¿Quién se acuerda de las fechas importantes?"
+  },
+  {
+    "id": 11,
+    "cat": "De diario",
+    "q": "¿Quién tiene más cosas sin terminar?"
+  },
+  {
+    "id": 12,
+    "cat": "De diario",
+    "q": "¿Quién contestaría antes un mensaje?"
+  },
+  {
+    "id": 14,
+    "cat": "De diario",
+    "q": "¿Quién cocina mejor?"
+  },
+  {
+    "id": 16,
+    "cat": "De diario",
+    "q": "¿Quién es más de ver la serie otra vez que una nueva?"
+  },
+  {
+    "id": 18,
+    "cat": "De diario",
+    "q": "¿Quién llega antes a los sitios?"
+  },
+  {
+    "id": 19,
+    "cat": "De diario",
+    "q": "¿Quién tiene más pestañas abiertas en el móvil?"
+  },
+  {
+    "id": 20,
+    "cat": "De diario",
+    "q": "¿Quién se deja más tazas de café por ahí?"
+  },
+  {
+    "id": 21,
+    "cat": "De diario",
+    "q": "¿Quién pone más alarmas antes de levantarse?"
+  },
+  {
+    "id": 22,
+    "cat": "De diario",
+    "q": "¿Quién pierde más veces las llaves?"
+  },
+  {
+    "id": 32,
+    "cat": "De diario",
+    "q": "¿Quién elegiría la peli y quién se arrepentiría de ella?"
+  },
+  {
+    "id": 40,
+    "cat": "De diario",
+    "q": "¿Quién se queda más rato en el sofá después de comer?"
+  },
+  {
+    "id": 42,
+    "cat": "De diario",
+    "q": "¿Quién se queda sin batería en el móvil más veces?"
+  },
+  {
+    "id": 43,
+    "cat": "De diario",
+    "q": "¿Quién tiene más listas de «cosas por hacer»?"
+  },
+  {
+    "id": 45,
+    "cat": "De diario",
+    "q": "¿Quién se acuerda mejor de los cumpleaños?"
+  },
+  {
+    "id": 48,
+    "cat": "De diario",
+    "q": "¿Quién pone peor cara si se queda sin café?"
+  },
+  {
+    "id": 1,
+    "cat": "De viaje",
+    "q": "¿Quién es más probable que se pierda con el mapa en la mano?"
+  },
+  {
+    "id": 3,
+    "cat": "De viaje",
+    "q": "¿Quién tiene peor orientación?"
+  },
+  {
+    "id": 6,
+    "cat": "De viaje",
+    "q": "¿Quién sería la primera persona en hacer amigos en un viaje?"
+  },
+  {
+    "id": 13,
+    "cat": "De viaje",
+    "q": "¿Quién se emociona más con un plan de viaje?"
+  },
+  {
+    "id": 23,
+    "cat": "De viaje",
+    "q": "¿Quién es más de planear y quién de improvisar?"
+  },
+  {
+    "id": 28,
+    "cat": "De viaje",
+    "q": "¿Quién se pone más nervioso antes de un viaje?"
+  },
+  {
+    "id": 33,
+    "cat": "De viaje",
+    "q": "¿Quién se adaptaría antes a vivir en otro país?"
+  },
+  {
+    "id": 34,
+    "cat": "De viaje",
+    "q": "¿Quién se llevaría más cosas a una isla desierta?"
+  },
+  {
+    "id": 35,
+    "cat": "De viaje",
+    "q": "¿Quién es más de playa y quién de montaña?"
+  },
+  {
+    "id": 41,
+    "cat": "De viaje",
+    "q": "¿Quién diría que sí a un plan loco a las doce de la noche?"
+  },
+  {
+    "id": 46,
+    "cat": "De viaje",
+    "q": "¿Quién descubriría antes un sitio bonito en un viaje?"
+  },
+  {
+    "id": 47,
+    "cat": "De viaje",
+    "q": "¿Quién tardaría más en hacer la maleta?"
+  },
+  {
+    "id": 49,
+    "cat": "De viaje",
+    "q": "¿Quién se haría amigo antes de un desconocido?"
+  },
+  {
+    "id": 10,
+    "cat": "Con Mika",
+    "q": "¿Quién le habla más a Mika?"
+  },
+  {
+    "id": 15,
+    "cat": "Con Mika",
+    "q": "¿Quién tiene el móvil con más fotos de Mika?"
+  },
+  {
+    "id": 36,
+    "cat": "Con Mika",
+    "q": "¿A quién obedece más Mika?"
+  },
+  {
+    "id": 37,
+    "cat": "Con Mika",
+    "q": "¿A quién le da más besos Mika?"
+  },
+  {
+    "id": 38,
+    "cat": "Con Mika",
+    "q": "¿Quién le compra más juguetes a Mika?"
+  },
+  {
+    "id": 5,
+    "cat": "Para reír",
+    "q": "¿Quién ganaría una discusión sobre quién tiene razón?"
+  },
+  {
+    "id": 8,
+    "cat": "Para reír",
+    "q": "¿Quién es más cabezón?"
+  },
+  {
+    "id": 17,
+    "cat": "Para reír",
+    "q": "¿Quién es más cascarrabias?"
+  },
+  {
+    "id": 24,
+    "cat": "Para reír",
+    "q": "¿Quién se ríe más fuerte?"
+  },
+  {
+    "id": 25,
+    "cat": "Para reír",
+    "q": "¿Quién cuenta peor un chiste?"
+  },
+  {
+    "id": 26,
+    "cat": "Para reír",
+    "q": "¿Quién se enfada más rápido, pero se le pasa antes?"
+  },
+  {
+    "id": 30,
+    "cat": "Para reír",
+    "q": "¿Quién ganaría en un juego de mesa?"
+  },
+  {
+    "id": 31,
+    "cat": "Para reír",
+    "q": "¿Quién tiene mejor gusto para la música?"
+  },
+  {
+    "id": 44,
+    "cat": "Para reír",
+    "q": "¿Quién se marcaría un karaoke sin que se lo pidan?"
+  },
+  {
+    "id": 2,
+    "cat": "Un poco más allá",
+    "q": "¿Quién llora antes en una peli?"
+  },
+  {
+    "id": 27,
+    "cat": "Un poco más allá",
+    "q": "¿Quién da mejores consejos?"
+  },
+  {
+    "id": 29,
+    "cat": "Un poco más allá",
+    "q": "¿Quién guarda mejor un secreto?"
+  },
+  {
+    "id": 39,
+    "cat": "Un poco más allá",
+    "q": "¿Quién se emociona más con un regalo, antes incluso de abrirlo?"
+  },
+  {
+    "id": 50,
+    "cat": "De diario",
+    "q": "¿Quién abriría la nevera tres veces sin sacar nada?"
+  },
+  {
+    "id": 51,
+    "cat": "De diario",
+    "q": "¿Quién convertiría un recado rápido en una aventura de dos horas?"
+  },
+  {
+    "id": 52,
+    "cat": "De diario",
+    "q": "¿Quién cambiaría los planes por una siesta?"
+  },
+  {
+    "id": 53,
+    "cat": "De diario",
+    "q": "¿Quién se acordaría de llevar una chaqueta por si refresca?"
+  },
+  {
+    "id": 54,
+    "cat": "De diario",
+    "q": "¿Quién empieza a bailar mientras cocina?"
+  },
+  {
+    "id": 55,
+    "cat": "De diario",
+    "q": "¿Quién guardaría una caja bonita por si algún día sirve para algo?"
+  },
+  {
+    "id": 56,
+    "cat": "De viaje",
+    "q": "¿Quién encontraría el mejor sitio para comer sin haberlo buscado?"
+  },
+  {
+    "id": 57,
+    "cat": "De viaje",
+    "q": "¿Quién propondría un desvío solo para ver el atardecer?"
+  },
+  {
+    "id": 58,
+    "cat": "De viaje",
+    "q": "¿Quién querría quedarse un día más de vacaciones?"
+  },
+  {
+    "id": 59,
+    "cat": "De viaje",
+    "q": "¿Quién haría más fotos de los detalles pequeños de una ciudad?"
+  },
+  {
+    "id": 60,
+    "cat": "De viaje",
+    "q": "¿Quién se atrevería a probar antes un plato desconocido?"
+  },
+  {
+    "id": 61,
+    "cat": "De viaje",
+    "q": "¿Quién elegiría una escapada sin mirar el destino hasta llegar al aeropuerto?"
+  },
+  {
+    "id": 62,
+    "cat": "Con Mika",
+    "q": "¿Quién acaba cediéndole más espacio en el sofá a Mika?"
+  },
+  {
+    "id": 63,
+    "cat": "Con Mika",
+    "q": "¿Quién le pondría un apodo nuevo cada semana?"
+  },
+  {
+    "id": 64,
+    "cat": "Con Mika",
+    "q": "¿Quién se inventaría lo que Mika está pensando?"
+  },
+  {
+    "id": 65,
+    "cat": "Con Mika",
+    "q": "¿Quién alargaría un paseo porque Mika está disfrutando?"
+  },
+  {
+    "id": 66,
+    "cat": "Con Mika",
+    "q": "¿Quién se pararía a enseñarle a Mika un sitio nuevo?"
+  },
+  {
+    "id": 67,
+    "cat": "Con Mika",
+    "q": "¿Quién sería más fácil de convencer con una mirada de Mika?"
+  },
+  {
+    "id": 68,
+    "cat": "Para reír",
+    "q": "¿Quién se sabría una canción entera pero inventaría casi toda la letra?"
+  },
+  {
+    "id": 69,
+    "cat": "Para reír",
+    "q": "¿Quién se reiría en el momento menos oportuno?"
+  },
+  {
+    "id": 70,
+    "cat": "Para reír",
+    "q": "¿Quién pondría un nombre a una planta de casa?"
+  },
+  {
+    "id": 71,
+    "cat": "Para reír",
+    "q": "¿Quién empezaría una competición absurda por diversión?"
+  },
+  {
+    "id": 72,
+    "cat": "Para reír",
+    "q": "¿Quién podría improvisar una excusa para pedir otro postre?"
+  },
+  {
+    "id": 73,
+    "cat": "Para reír",
+    "q": "¿Quién haría el ridículo antes con tal de hacer reír al otro?"
+  },
+  {
+    "id": 74,
+    "cat": "Un poco más allá",
+    "q": "¿Quién se emociona más con los detalles inesperados?"
+  },
+  {
+    "id": 75,
+    "cat": "Un poco más allá",
+    "q": "¿Quién se da cuenta antes de que el otro necesita un rato de calma?"
+  },
+  {
+    "id": 76,
+    "cat": "Un poco más allá",
+    "q": "¿Quién se atrevería antes a empezar un proyecto totalmente nuevo?"
+  },
+  {
+    "id": 77,
+    "cat": "Un poco más allá",
+    "q": "¿Quién suele recordar los momentos pequeños de un viaje?"
+  },
+  {
+    "id": 78,
+    "cat": "Un poco más allá",
+    "q": "¿Quién propondría desconectar de los móviles durante una tarde?"
+  },
+  {
+    "id": 79,
+    "cat": "Un poco más allá",
+    "q": "¿Quién encontraría antes una buena manera de celebrar algo sin gastar dinero?"
+  }
+];
+const categories=['Todas','De diario','De viaje','Con Mika','Para reír','Un poco más allá'];
+const $=id=>document.getElementById(id);
+const storageKey='regalo.quien.v1';
+let state={cat:'Todas',seen:[],current:null};
+try{const s=JSON.parse(localStorage.getItem(storageKey)||'null');if(s&&categories.includes(s.cat)&&Array.isArray(s.seen)){state={cat:s.cat,seen:s.seen.filter(id=>questions.some(q=>q.id===id)),current:questions.some(q=>q.id===s.current)?s.current:null}}}catch(e){}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch(e){}}
+function pool(){return state.cat==='Todas'?questions:questions.filter(q=>q.cat===state.cat)}
+function render(){
+ const set=pool(),q=questions.find(q=>q.id===state.current),seen=new Set(state.seen);
+ const left=set.filter(q=>!seen.has(q.id)).length;
+ $('categories').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===state.cat)));
+ $('category').textContent=q?q.cat:state.cat;
+ $('question').textContent=q?q.q:'Ya habéis recorrido todas las preguntas de esta categoría.';
+ $('progress').textContent=(set.length-left)+' de '+set.length+' preguntas vistas'+(left===0?' · Ronda completa':'');
+ $('next').hidden=left===0;
+ $('restart').hidden=left!==0;
+ save();
+}
+function draw(){
+ const remaining=pool().filter(q=>!state.seen.includes(q.id));
+ if(!remaining.length){state.current=null;render();return}
+ const q=remaining[Math.floor(Math.random()*remaining.length)];state.current=q.id;state.seen.push(q.id);render();
+ const card=$('card');card.classList.remove('card-enter');void card.offsetWidth;card.classList.add('card-enter');
+}
+categories.forEach(cat=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.category=cat;b.textContent=cat;b.addEventListener('click',()=>{if(state.cat===cat)return;state.cat=cat;draw()});$('categories').appendChild(b)});
+$('next').addEventListener('click',draw);
+$('restart').addEventListener('click',()=>{const ids=new Set(pool().map(q=>q.id));state.seen=state.seen.filter(id=>!ids.has(id));draw()});
+if(state.current!==null&&pool().some(q=>q.id===state.current)){if(!state.seen.includes(state.current))state.seen.push(state.current);render()}else{draw()}
+</script><script src="../progreso-lasaiii.js" data-puerta="33" defer></script></body></html>

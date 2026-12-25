@@ -6,10 +6,10 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F8F3E9">
 <title>Y hasta aquí, por hoy</title>
-<link rel="stylesheet" href="../assets/tipografia.css">
+<link rel="stylesheet" href="../assets/tipografia.css"><link rel="stylesheet" href="../assets/coherencia.css">
 <style>
 *{box-sizing:border-box}html{background:#F8F3E9}body{margin:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:#2B3A55;font-family:var(--gift-font);background:radial-gradient(120% 60% at 50% 0,#FFFDF8 0,#F8F3E9 60%)}
-canvas{position:fixed;inset:0;pointer-events:none;z-index:0}.wrap{position:relative;z-index:1;width:min(100%,490px);padding:36px 22px calc(82px + env(safe-area-inset-bottom))}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:0}.wrap{position:relative;z-index:1;width:min(100%,490px);padding:24px 22px calc(32px + env(safe-area-inset-bottom))}
 .note{border:1px solid #D9D0BD;border-radius:14px;background:#FFFDF8;padding:36px 24px 32px;box-shadow:0 16px 32px -25px #293B52}
 .eyebrow{font-size:11px;font-weight:700;letter-spacing:.13em;color:#627B61;text-transform:uppercase;margin:0 0 17px}
 h1{font-size:clamp(35px,8.5vw,47px);line-height:1.05;letter-spacing:-.05em;margin:0 0 24px;color:#24407A}
@@ -20,7 +20,7 @@ a:focus-visible{outline:2px solid #24407A;outline-offset:3px}
 </head>
 <body>
 <canvas id="cv" aria-hidden="true"></canvas>
-<main class="wrap"><div class="note"><p class="eyebrow">Carta 35</p><h1>Y hasta aquí,<br>por hoy.</h1><p>No hace falta descubrirlo todo de golpe. Guarda las cartas, vuelve a ellas cuando te apetezca y haz tuyo este pequeño rincón.</p><p>Si alguna de estas cosas consigue alegrarte un día dentro de unos meses, habrá merecido la pena preparar todo esto.</p><p class="signoff">¡Disfrútalo mucho, bonita! ♡</p></div></main>
+<main class="wrap"><nav class="gift-top" aria-label="Volver a las puertas"><a class="gift-return" href="../inicio-b51b4de755/">← Las puertas</a></nav><div class="note"><p class="eyebrow">Carta 35</p><h1>Y hasta aquí,<br>por hoy.</h1><p>No hace falta descubrirlo todo de golpe. Guarda las cartas, vuelve a ellas cuando te apetezca y haz tuyo este pequeño rincón.</p><p>Si alguna de estas cosas consigue alegrarte un día dentro de unos meses, habrá merecido la pena preparar todo esto.</p><p class="signoff">¡Disfrútalo mucho, bonita! ♡</p></div></main>
 <script>
 (function(){
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -35,7 +35,7 @@ for(const p of particles){p.y+=p.v;p.r+=p.s;p.x+=Math.sin(p.y/35)*.6;x.save();x.
 requestAnimationFrame(draw)
 })();
 </script>
-<a class="back" href="../inicio-b51b4de755/">← Las puertas</a>
+
 <script src="../progreso-lasaiii.js" data-puerta="35" defer></script>
 </body>
 </html>
