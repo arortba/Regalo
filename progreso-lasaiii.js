@@ -1,9 +1,9 @@
 (function () {
   'use strict';
   // Keep the original three-door threshold and stored discoveries.
-  var thresholdDoors = ['16','17','18','20','21','33'];
+  var thresholdDoors = ['16','17','18','20','33'];
   var active = ['16','17','18','19','20','33','35'];
-  var known = ['16','17','18','19','20','21','33','35'];
+  var known = active.slice(); // La carta 21 permanece reservada.
   var key = 'lasaiii.descubiertas.v1';
   var memory = [];
   function clean(list) { return Array.isArray(list) ? known.filter(function(n){return list.indexOf(n) !== -1;}) : []; }
@@ -27,7 +27,7 @@
     var initialCount = thresholdDoors.filter(function(n){return seen.indexOf(n)!==-1;}).length;
     var ready = initialCount >= 3;
     // The reserved door does not leave an otherwise complete gift permanently unfinished.
-    var available = seen.indexOf('21') !== -1 ? known : active;
+    var available = active;
     var count = available.filter(function(n){return seen.indexOf(n)!==-1;}).length;
     var progress = document.getElementById('lasaiii-progress');
     if (progress) {
